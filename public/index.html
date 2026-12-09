@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Warung Kemang - Belanja Harian Kelurahan Bangka</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header-top">
+        <h1 class="brand">Warung Kemang</h1>
+        <button id="cart-toggle" class="cart-toggle" type="button" aria-expanded="false">
+          Keranjang (<span id="cart-count">0</span>)
+        </button>
+      </div>
+      <div class="notice">
+        Pengiriman khusus wilayah <strong>Kelurahan Bangka, Kec. Mampang Prapatan, Jakarta Selatan</strong>.
+      </div>
+      <input
+        id="search-input"
+        class="search-input"
+        type="search"
+        placeholder="Cari produk atau tag (contoh: minuman, telur, martabak)..."
+        autocomplete="off"
+      >
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="cart-panel" class="cart-panel" aria-label="Keranjang Belanja" hidden>
+      <h2>Keranjang Belanja</h2>
+      <ul id="cart-items" class="cart-list"></ul>
+      <p id="cart-empty" class="cart-empty">Keranjang masih kosong.</p>
+      <div class="cart-footer">
+        <span>Total</span>
+        <span id="cart-total">Rp0</span>
+      </div>
+
+      <div id="checkout-section" class="checkout-box" hidden>
+        <h3>Data Penerima &amp; Pengiriman</h3>
+        <p class="checkout-notice">
+          Pesanan hanya dapat dikirim ke wilayah <strong>Kelurahan Bangka, Kec. Mampang Prapatan, Jakarta Selatan</strong>. Alamat akan diperiksa manual oleh pemilik toko sebelum pesanan diproses.
+        </p>
+
+        <div class="payment-box">
+          <strong>Pembayaran Manual (Transfer BCA &amp; QRIS):</strong>
+          <ul id="payment-list"></ul>
+        </div>
+
+        <form id="checkout-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="customer-name">Nama Penerima *</label>
+            <input id="customer-name" name="customerName" class="form-input" type="text" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="customer-phone">Nomor WhatsApp Penerima *</label>
+            <input id="customer-phone" name="customerPhone" class="form-input" type="tel" placeholder="08xxxxxxxxxx atau 628xxxxxxxxxx" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="customer-address">Alamat Lengkap (Kelurahan Bangka) *</label>
+            <textarea id="customer-address" name="address" class="form-input" rows="2" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="customer-landmark">Detail Lokasi / Patokan *</label>
+            <input id="customer-landmark" name="landmark" class="form-input" type="text" placeholder="Contoh: depan pagar hijau, gang masuk sebelah warung..." required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="order-note">Catatan Pesanan (Opsional)</label>
+            <input id="order-note" name="note" class="form-input" type="text" placeholder="Contoh: jangan terlalu pedas, bel pintu">
+          </div>
+
+          <ul id="checkout-errors" class="form-errors" hidden></ul>
+
+          <button type="submit" class="btn checkout-btn">Pesan via WhatsApp</button>
+          <p class="disclaimer-note">
+            Total awal di layar bersifat informatif; konfirmasi harga, ketersediaan, dan pembayaran dilakukan manual melalui WhatsApp.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <div id="catalog-grid" class="grid" aria-live="polite"></div>
+    <div id="scroll-sentinel" class="status-msg" hidden>Memuat produk lainnya...</div>
+    <p id="empty-state" class="status-msg" hidden>Produk tidak ditemukan.</p>
+  </main>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

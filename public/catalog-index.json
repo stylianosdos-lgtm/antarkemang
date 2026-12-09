@@ -1,0 +1,52 @@
+[
+  {
+    "id": "product-001",
+    "name": "Air Mineral 600ml",
+    "price": 5000,
+    "position": 1,
+    "tags": ["minuman", "air", "botol"],
+    "image": "/images/air-mineral.webp",
+    "active": true,
+    "activeHours": { "enabled": false, "start": "00:00", "end": "23:59" }
+  },
+  {
+    "id": "product-002",
+    "name": "Telur Ayam Negeri 1 kg",
+    "price": 28000,
+    "position": 2,
+    "tags": ["sembako", "protein", "telur"],
+    "image": "/images/telur-ayam.webp",
+    "active": true,
+    "activeHours": { "enabled": false, "start": "00:00", "end": "23:59" }
+  },
+  {
+    "id": "product-003",
+    "name": "Martabak Manis Keju",
+    "price": 32000,
+    "position": 3,
+    "tags": ["makanan", "martabak", "sore-malam"],
+    "image": "/images/martabak.webp",
+    "active": true,
+    "activeHours": { "enabled": true, "start": "16:00", "end": "23:00" }
+  },
+  {
+    "id": "product-004",
+    "name": "Nasi Goreng Kampung",
+    "price": 18000,
+    "position": 4,
+    "tags": ["makanan", "nasi", "malam-pagi"],
+    "image": "/images/nasi-goreng.webp",
+    "active": true,
+    "activeHours": { "enabled": true, "start": "20:00", "end": "02:00" }
+  },
+  {
+    "id": "product-005",
+    "name": "Minyak Goreng Pouch 1L",
+    "price": 19500,
+    "position": 5,
+    "tags": ["sembako", "minyak", "dapur"],
+    "image": "/images/minyak-goreng.webp",
+    "active": false,
+    "activeHours": { "enabled": false, "start": "00:00", "end": "23:59" }
+  }
+]
