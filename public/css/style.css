@@ -376,3 +376,18 @@ textarea.form-input { min-height: 66px; resize: vertical; }
     transition-duration: .01ms !important;
   }
 }
+
+.cart-thumb {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  object-fit: contain;
+  padding: 4px;
+  border: 1px solid #edf0eb;
+  border-radius: 10px;
+  background: #f5f8f1;
+}
+
+@media (max-width: 390px) {
+  .cart-thumb { width: 42px; height: 42px; flex-basis: 42px; }
+}
