@@ -101,7 +101,7 @@ function renderCart() {
   const { lines, totalCount, totalAmount } = getCartSummary(cartState);
   countEl.textContent = String(totalCount);
   bottomCountEl.textContent = String(totalCount);
-  summaryCountEl.textContent = totalCount + (totalCount === 1 ? " item" : " item");
+  summaryCountEl.textContent = lines.length + " produk · " + totalCount + " item";
   totalEl.textContent = formatRupiah(totalAmount);
 
   listEl.innerHTML = "";
@@ -120,6 +120,15 @@ function renderCart() {
   lines.forEach((line) => {
     const li = document.createElement("li");
     li.className = "cart-row";
+
+    const thumb = document.createElement("img");
+    thumb.className = "cart-thumb";
+    thumb.alt = "";
+    if (line.image) {
+      thumb.src = line.image;
+    } else {
+      thumb.hidden = true;
+    }
 
     const info = document.createElement("div");
     info.className = "cart-item-info";
@@ -157,6 +166,7 @@ function renderCart() {
         id: line.id,
         name: line.name,
         price: line.price,
+        image: line.image,
         active: true
       });
       renderCart();
@@ -174,7 +184,7 @@ function renderCart() {
     });
 
     actions.append(decBtn, incBtn, delBtn);
-    li.append(info, actions);
+    li.append(thumb, info, actions);
     frag.appendChild(li);
   });
 
