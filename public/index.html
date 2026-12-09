@@ -2,93 +2,220 @@
 <html lang="id">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f3">
+  <meta name="description" content="Belanja kebutuhan harian dengan mudah di Warung Kemang. Pengiriman untuk wilayah Kelurahan Bangka, Jakarta Selatan.">
   <title>Warung Kemang - Belanja Harian Kelurahan Bangka</title>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container">
+  <header class="header" id="home">
+    <div class="container header-inner">
       <div class="header-top">
-        <h1 class="brand">Warung Kemang</h1>
-        <button id="cart-toggle" class="cart-toggle" type="button" aria-expanded="false">
-          Keranjang (<span id="cart-count">0</span>)
+        <a class="brand" href="#home" aria-label="Warung Kemang, kembali ke beranda">
+          <span class="brand-mark" aria-hidden="true">WK</span>
+          <span class="brand-copy">
+            <span class="brand-name">Warung Kemang</span>
+            <span class="brand-caption">Belanja dekat, jadi praktis</span>
+          </span>
+        </a>
+
+        <button id="cart-toggle" class="cart-toggle" type="button" aria-expanded="false" aria-controls="cart-panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+          <span class="cart-toggle-label">Keranjang</span>
+          <span id="cart-count" class="cart-count" aria-live="polite">0</span>
         </button>
       </div>
-      <div class="notice">
-        Pengiriman khusus wilayah <strong>Kelurahan Bangka, Kec. Mampang Prapatan, Jakarta Selatan</strong>.
+
+      <div class="delivery-strip">
+        <span class="delivery-dot" aria-hidden="true"></span>
+        <p><strong>Area pengiriman:</strong> Kelurahan Bangka, Mampang Prapatan, Jakarta Selatan</p>
       </div>
-      <input
-        id="search-input"
-        class="search-input"
-        type="search"
-        placeholder="Cari produk atau tag (contoh: minuman, telur, martabak)..."
-        autocomplete="off"
-      >
+
+      <label class="search-wrap" for="search-input">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></svg>
+        <input
+          id="search-input"
+          class="search-input"
+          type="search"
+          placeholder="Cari telur, minuman, martabak..."
+          autocomplete="off"
+          aria-label="Cari produk"
+        >
+        <kbd class="search-hint">Cari</kbd>
+      </label>
     </div>
   </header>
 
-  <main class="container">
-    <section id="cart-panel" class="cart-panel" aria-label="Keranjang Belanja" hidden>
-      <h2>Keranjang Belanja</h2>
-      <ul id="cart-items" class="cart-list"></ul>
-      <p id="cart-empty" class="cart-empty">Keranjang masih kosong.</p>
-      <div class="cart-footer">
-        <span>Total</span>
-        <span id="cart-total">Rp0</span>
+  <main class="container main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> WARUNG LOKAL ANDALANMU</p>
+        <h1 id="hero-title">Kebutuhan harian,<br><em>lebih dekat.</em></h1>
+        <p class="hero-description">Belanja kebutuhan rumah dan makanan favorit tanpa perlu jauh-jauh. Pilih yang kamu butuhkan, pesan dengan mudah.</p>
+        <a class="hero-cta" href="#catalog">Mulai belanja <span aria-hidden="true">→</span></a>
       </div>
-
-      <div id="checkout-section" class="checkout-box" hidden>
-        <h3>Data Penerima &amp; Pengiriman</h3>
-        <p class="checkout-notice">
-          Pesanan hanya dapat dikirim ke wilayah <strong>Kelurahan Bangka, Kec. Mampang Prapatan, Jakarta Selatan</strong>. Alamat akan diperiksa manual oleh pemilik toko sebelum pesanan diproses.
-        </p>
-
-        <div class="payment-box">
-          <strong>Pembayaran Manual (Transfer BCA &amp; QRIS):</strong>
-          <ul id="payment-list"></ul>
-        </div>
-
-        <form id="checkout-form" novalidate>
-          <div class="form-group">
-            <label class="form-label" for="customer-name">Nama Penerima *</label>
-            <input id="customer-name" name="customerName" class="form-input" type="text" required>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="customer-phone">Nomor WhatsApp Penerima *</label>
-            <input id="customer-phone" name="customerPhone" class="form-input" type="tel" placeholder="08xxxxxxxxxx atau 628xxxxxxxxxx" required>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="customer-address">Alamat Lengkap (Kelurahan Bangka) *</label>
-            <textarea id="customer-address" name="address" class="form-input" rows="2" required></textarea>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="customer-landmark">Detail Lokasi / Patokan *</label>
-            <input id="customer-landmark" name="landmark" class="form-input" type="text" placeholder="Contoh: depan pagar hijau, gang masuk sebelah warung..." required>
-          </div>
-
-          <div class="form-group">
-            <label class="form-label" for="order-note">Catatan Pesanan (Opsional)</label>
-            <input id="order-note" name="note" class="form-input" type="text" placeholder="Contoh: jangan terlalu pedas, bel pintu">
-          </div>
-
-          <ul id="checkout-errors" class="form-errors" hidden></ul>
-
-          <button type="submit" class="btn checkout-btn">Pesan via WhatsApp</button>
-          <p class="disclaimer-note">
-            Total awal di layar bersifat informatif; konfirmasi harga, ketersediaan, dan pembayaran dilakukan manual melalui WhatsApp.
-          </p>
-        </form>
+      <div class="hero-art" aria-hidden="true">
+        <span class="hero-sun"></span>
+        <span class="hero-spark spark-one">✳</span>
+        <span class="hero-spark spark-two">✦</span>
+        <div class="hero-bag">🛍️</div>
+        <div class="hero-note"><span>Belanja lokal</span><strong>Jadi lebih mudah!</strong></div>
+        <span class="hero-leaf leaf-one"></span>
+        <span class="hero-leaf leaf-two"></span>
       </div>
     </section>
 
-    <div id="catalog-grid" class="grid" aria-live="polite"></div>
-    <div id="scroll-sentinel" class="status-msg" hidden>Memuat produk lainnya...</div>
-    <p id="empty-state" class="status-msg" hidden>Produk tidak ditemukan.</p>
+    <section class="category-section" aria-labelledby="category-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">PILIH SESUAI KEBUTUHAN</p>
+          <h2 id="category-title">Mau belanja apa?</h2>
+        </div>
+        <span class="section-decor" aria-hidden="true">✳</span>
+      </div>
+      <div class="category-list" id="category-list" role="group" aria-label="Filter kategori produk">
+        <button class="category-chip is-active" type="button" data-category="semua" aria-pressed="true"><span>✨</span> Semua</button>
+        <button class="category-chip" type="button" data-category="sembako" aria-pressed="false"><span>🧺</span> Sembako</button>
+        <button class="category-chip" type="button" data-category="makanan" aria-pressed="false"><span>🍽️</span> Makanan</button>
+        <button class="category-chip" type="button" data-category="minuman" aria-pressed="false"><span>🥤</span> Minuman</button>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+      <div class="product-heading">
+        <div>
+          <p class="section-kicker">PILIHAN WARUNG KEMANG</p>
+          <h2 id="catalog-title">Temukan favoritmu</h2>
+        </div>
+        <span id="product-count" class="product-count">Memuat produk...</span>
+      </div>
+
+      <div id="catalog-grid" class="grid" aria-live="polite"></div>
+      <div id="scroll-sentinel" class="status-msg" hidden>Memuat produk lainnya...</div>
+      <p id="empty-state" class="empty-state" hidden>
+        <span aria-hidden="true">🔎</span>
+        <strong>Produk belum ditemukan</strong>
+        <span>Coba kata kunci atau kategori yang berbeda.</span>
+      </p>
+    </section>
+
+    <section class="local-promise" aria-label="Informasi layanan">
+      <span class="promise-icon" aria-hidden="true">💚</span>
+      <div><strong>Dukung warung sekitar</strong><p>Belanja praktis dari toko lokal di lingkunganmu.</p></div>
+    </section>
   </main>
+
+  <nav class="bottom-nav" aria-label="Navigasi utama">
+    <a class="nav-item is-current" href="#home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>
+      <span>Beranda</span>
+    </a>
+    <a class="nav-item" href="#catalog">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+      <span>Produk</span>
+    </a>
+    <button class="nav-item nav-cart" id="bottom-cart-toggle" type="button" aria-expanded="false" aria-controls="cart-panel">
+      <span class="nav-cart-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></svg>
+        <span class="nav-cart-count" id="bottom-cart-count">0</span>
+      </span>
+      <span>Keranjang</span>
+    </button>
+    <a class="nav-item" href="https://wa.me/6285714793092" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3 20l.9-4.7a8.5 8.5 0 1 1 16.6-3.6Z"/><path d="M8.5 8.4c.3-.6.6-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .5l-.5.6c-.2.2-.2.4-.1.6.4.7 1 1.3 1.7 1.7.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .3-.1 1-.6 1.4-.5.4-1.1.6-1.8.5-1.1-.2-2.4-.8-3.7-2-1.1-1-1.8-2.2-2-3.1-.2-.8.1-1.5.5-1.9Z"/></svg>
+      <span>Bantuan</span>
+    </a>
+  </nav>
+
+  <div id="cart-backdrop" class="cart-backdrop" hidden></div>
+
+  <section id="cart-panel" class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-describedby="cart-description" tabindex="-1" hidden>
+    <div class="cart-sheet">
+      <div class="sheet-grabber" aria-hidden="true"><span></span></div>
+      <header class="cart-header">
+        <div>
+          <p class="cart-overline">RINGKASAN BELANJA</p>
+          <h2 id="cart-title">Keranjang Anda</h2>
+          <p id="cart-description" class="cart-description">Periksa pesanan sebelum melanjutkan.</p>
+        </div>
+        <button id="cart-close" class="cart-close" type="button" aria-label="Tutup keranjang">×</button>
+      </header>
+
+      <div class="cart-body">
+        <div class="cart-items-heading">
+          <strong>Item belanja</strong>
+          <span id="cart-summary-count">0 item</span>
+        </div>
+        <ul id="cart-items" class="cart-list"></ul>
+        <p id="cart-empty" class="cart-empty">
+          <span aria-hidden="true">🛒</span>
+          <strong>Keranjangmu masih kosong</strong>
+          <span>Yuk, pilih kebutuhan yang ingin kamu beli.</span>
+        </p>
+
+        <div id="checkout-section" class="checkout-box" hidden>
+          <div class="checkout-heading">
+            <p class="section-kicker">TINGGAL SELANGKAH LAGI</p>
+            <h3>Data pengiriman</h3>
+            <p>Isi detail penerima agar pesanan mudah kami antar.</p>
+          </div>
+
+          <p class="checkout-notice">
+            Pesanan hanya dapat dikirim ke wilayah <strong>Kelurahan Bangka, Kec. Mampang Prapatan, Jakarta Selatan</strong>. Alamat akan diperiksa manual oleh pemilik toko sebelum pesanan diproses.
+          </p>
+
+          <details class="payment-box">
+            <summary>Informasi pembayaran</summary>
+            <div class="payment-content">
+              <ul id="payment-list"></ul>
+              <p>Konfirmasi nominal dan metode pembayaran dilakukan melalui WhatsApp.</p>
+            </div>
+          </details>
+
+          <form id="checkout-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="customer-name">Nama Penerima *</label>
+              <input id="customer-name" name="customerName" class="form-input" type="text" autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="customer-phone">Nomor WhatsApp Penerima *</label>
+              <input id="customer-phone" name="customerPhone" class="form-input" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xxxxxxxxxx atau 628xxxxxxxxxx" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="customer-address">Alamat Lengkap (Kelurahan Bangka) *</label>
+              <textarea id="customer-address" name="address" class="form-input" rows="2" autocomplete="street-address" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="customer-landmark">Detail Lokasi / Patokan *</label>
+              <input id="customer-landmark" name="landmark" class="form-input" type="text" placeholder="Contoh: depan pagar hijau, gang masuk sebelah warung..." required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="order-note">Catatan Pesanan (Opsional)</label>
+              <input id="order-note" name="note" class="form-input" type="text" placeholder="Contoh: jangan terlalu pedas, bel pintu">
+            </div>
+
+            <ul id="checkout-errors" class="form-errors" hidden></ul>
+          </form>
+          <p class="disclaimer-note">Total awal di layar bersifat informatif; konfirmasi harga, ketersediaan, dan pembayaran dilakukan manual melalui WhatsApp.</p>
+        </div>
+      </div>
+
+      <footer id="cart-footer" class="cart-footer" hidden>
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <strong id="cart-total">Rp0</strong>
+        </div>
+        <button type="submit" form="checkout-form" class="btn checkout-btn">Pesan via WhatsApp <span aria-hidden="true">→</span></button>
+      </footer>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script type="module" src="/js/app.js"></script>
 </body>

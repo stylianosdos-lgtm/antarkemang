@@ -18,7 +18,8 @@ function sanitizeItems(raw) {
       id: item.id,
       name: item.name,
       price: Number(item.price),
-      qty: Number(item.qty)
+      qty: Number(item.qty),
+      ...(typeof item.image === "string" && item.image ? { image: item.image } : {})
     }));
 }
 
@@ -57,13 +58,18 @@ export function addToCart(items, product) {
   const current = sanitizeItems(items);
   const idx = current.findIndex((i) => i.id === product.id);
   if (idx >= 0) {
-    current[idx] = { ...current[idx], qty: current[idx].qty + 1 };
+    current[idx] = {
+      ...current[idx],
+      qty: current[idx].qty + 1,
+      ...(typeof product.image === "string" && product.image ? { image: product.image } : {})
+    };
   } else {
     current.push({
       id: product.id,
       name: product.name || "Produk",
       price,
-      qty: 1
+      qty: 1,
+      ...(typeof product.image === "string" && product.image ? { image: product.image } : {})
     });
   }
   return saveCart(current);
