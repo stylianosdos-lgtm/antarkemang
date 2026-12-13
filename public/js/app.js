@@ -223,6 +223,8 @@ function renderCart() {
 
 function handleCheckoutSubmit(e) {
   e.preventDefault();
+  // Recalculate the displayed delivery charge at the exact time checkout is submitted.
+  renderCart();
   const errorsEl = document.getElementById("checkout-errors");
   errorsEl.innerHTML = "";
   errorsEl.hidden = true;
