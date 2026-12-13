@@ -391,3 +391,19 @@ textarea.form-input { min-height: 66px; resize: vertical; }
 @media (max-width: 390px) {
   .cart-thumb { width: 42px; height: 42px; flex-basis: 42px; }
 }
+
+/* Delivery fee and ETA summary in the shopping cart */
+.cart-delivery-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 7px;
+  color: #718077;
+  font-size: .73rem;
+  font-weight: 700;
+}
+.cart-delivery-row strong { color: #405b49; font-weight: 850; }
+.cart-eta { margin: 5px 0 10px; color: #89958c; font-size: .64rem; line-height: 1.45; }
+.cart-grand-total { padding-top: 9px; border-top: 1px dashed #e3eae1; }
+@media (max-width: 390px) { .category-chip { padding-inline: 12px; } }
