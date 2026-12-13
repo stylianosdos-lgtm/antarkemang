@@ -17,8 +17,10 @@ import {
 const BATCH_SIZE = 24;
 const CATEGORY_TAGS = {
   sembako: ["sembako", "dapur", "protein", "telur", "minyak"],
-  makanan: ["makanan"],
-  minuman: ["minuman", "air", "botol"]
+  makanan: ["makanan", "mie-instan", "mie"],
+  minuman: ["minuman", "air", "botol", "kopi", "teh", "susu"],
+  rokok: ["rokok", "tembakau"],
+  kesehatan: ["kesehatan", "obat-herbal", "obat-batuk"]
 };
 
 const formatRupiah = (amount) =>
@@ -27,6 +29,27 @@ const formatRupiah = (amount) =>
     currency: "IDR",
     maximumFractionDigits: 0
   }).format(amount);
+
+function getDeliveryDetails() {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Jakarta",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false
+  }).formatToParts(new Date());
+
+  const hour = Number(parts.find((part) => part.type === "hour").value);
+  const minute = Number(parts.find((part) => part.type === "minute").value);
+  const minutesNow = hour * 60 + minute;
+  // Tarif jam sibuk berlaku pukul 17.00 sampai 20.00 WIB (termasuk 20.00).
+  const isPeak = minutesNow >= 17 * 60 && minutesNow <= 20 * 60;
+
+  return {
+    fee: isPeak ? 10000 : 7000,
+    eta: isPeak ? "60–90 menit" : "30–60 menit",
+    isPeak
+  };
+}
 
 let cartState = loadCart();
 let activeList = [];
@@ -94,15 +117,22 @@ function renderCart() {
   const summaryCountEl = document.getElementById("cart-summary-count");
   const listEl = document.getElementById("cart-items");
   const emptyEl = document.getElementById("cart-empty");
+  const subtotalEl = document.getElementById("cart-subtotal");
+  const shippingEl = document.getElementById("cart-shipping");
+  const etaEl = document.getElementById("cart-eta");
   const totalEl = document.getElementById("cart-total");
   const checkoutSection = document.getElementById("checkout-section");
   const cartFooter = document.getElementById("cart-footer");
 
   const { lines, totalCount, totalAmount } = getCartSummary(cartState);
+  const delivery = getDeliveryDetails();
   countEl.textContent = String(totalCount);
   bottomCountEl.textContent = String(totalCount);
   summaryCountEl.textContent = lines.length + " produk · " + totalCount + " item";
-  totalEl.textContent = formatRupiah(totalAmount);
+  subtotalEl.textContent = formatRupiah(totalAmount);
+  shippingEl.textContent = formatRupiah(delivery.fee);
+  etaEl.textContent = "Estimasi sejak konfirmasi: " + delivery.eta + (delivery.isPeak ? " · Tarif jam sibuk 17.00–20.00 WIB" : "");
+  totalEl.textContent = formatRupiah(totalAmount + delivery.fee);
 
   listEl.innerHTML = "";
   if (!lines.length) {
@@ -224,10 +254,12 @@ function handleCheckoutSubmit(e) {
     return;
   }
 
+  const delivery = getDeliveryDetails();
   const message = buildWhatsAppMessage({
     customer: validation.data,
     summary,
-    note: form.note.value
+    note: form.note.value,
+    delivery
   });
 
   const waUrl = buildWhatsAppUrl(message);
@@ -239,6 +271,8 @@ function getProductCategory(product) {
   if (tags.some((tag) => CATEGORY_TAGS.makanan.includes(tag))) return "Makanan";
   if (tags.some((tag) => CATEGORY_TAGS.minuman.includes(tag))) return "Minuman";
   if (tags.some((tag) => CATEGORY_TAGS.sembako.includes(tag))) return "Sembako";
+  if (tags.some((tag) => CATEGORY_TAGS.rokok.includes(tag))) return "Rokok";
+  if (tags.some((tag) => CATEGORY_TAGS.kesehatan.includes(tag))) return "Kesehatan";
   return "Pilihan warung";
 }
 
@@ -289,7 +323,7 @@ function createProductCard(product, isAboveFold) {
   const tags = document.createElement("div");
   tags.className = "card-tags";
   tags.textContent = Array.isArray(product.tags)
-    ? product.tags.filter((tag) => !["makanan", "minuman", "sembako"].includes(String(tag).toLowerCase())).join(" • ")
+    ? product.tags.filter((tag) => !["makanan", "minuman", "sembako", "rokok", "kesehatan"].includes(String(tag).toLowerCase())).join(" • ")
     : "";
 
   const hours = document.createElement("div");
@@ -407,8 +441,8 @@ async function init() {
   renderPaymentInfo();
   renderCart();
 
-  cartToggle.addEventListener("click", () => setCartOpen(true, cartToggle));
-  bottomCartToggle.addEventListener("click", () => setCartOpen(true, bottomCartToggle));
+  cartToggle.addEventListener("click", () => { renderCart(); setCartOpen(true, cartToggle); });
+  bottomCartToggle.addEventListener("click", () => { renderCart(); setCartOpen(true, bottomCartToggle); });
   cartClose.addEventListener("click", () => setCartOpen(false));
   cartBackdrop.addEventListener("click", () => setCartOpen(false));
 
