@@ -2,6 +2,7 @@ import { isProductAvailable, sortCatalogByPosition } from "./products.js";
 import { filterCatalog, debounce } from "./search.js";
 import {
   loadCart,
+  saveCart,
   addToCart,
   decrementCartItem,
   removeCartItem,
@@ -51,7 +52,12 @@ function getDeliveryDetails() {
   };
 }
 
-let cartState = loadCart();
+const REMOVED_PRODUCT_IDS = new Set(["product-003", "product-004"]);
+const storedCart = loadCart();
+let cartState = storedCart.filter((item) => !REMOVED_PRODUCT_IDS.has(item.id));
+if (cartState.length !== storedCart.length) {
+  cartState = saveCart(cartState);
+}
 let activeList = [];
 let renderedCount = 0;
 let observer = null;
