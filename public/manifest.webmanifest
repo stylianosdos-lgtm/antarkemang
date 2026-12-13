@@ -16,7 +16,7 @@
       "purpose": "any"
     },
     {
-      "src": "/app-icon.svg",
+      "src": "/app-icon-maskable.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "maskable"
