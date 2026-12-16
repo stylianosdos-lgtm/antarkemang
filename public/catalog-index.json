@@ -372,15 +372,16 @@
   },
   {
     "id": "product-024",
-    "name": "Juara Teh Manis",
+    "name": "Rokok Juara Teh Manis",
     "price": 17000,
     "position": 22,
     "tags": [
-      "minuman",
-      "teh",
-      "juara"
+      "rokok",
+      "tembakau",
+      "juara",
+      "teh-manis"
     ],
-    "image": "/images/juara-teh-manis.webp",
+    "image": "/images/rokok-juara-teh-manis.webp",
     "active": true,
     "activeHours": {
       "enabled": false,
@@ -390,16 +391,16 @@
   },
   {
     "id": "product-025",
-    "name": "Juara Jambu",
+    "name": "Rokok Juara Jambu",
     "price": 17000,
     "position": 23,
     "tags": [
-      "minuman",
-      "jus",
-      "jambu",
-      "juara"
+      "rokok",
+      "tembakau",
+      "juara",
+      "jambu"
     ],
-    "image": "/images/juara-jambu.webp",
+    "image": "/images/rokok-juara-jambu.webp",
     "active": true,
     "activeHours": {
       "enabled": false,
@@ -409,16 +410,16 @@
   },
   {
     "id": "product-026",
-    "name": "Juara Mangga",
+    "name": "Rokok Juara Mangga",
     "price": 17000,
     "position": 24,
     "tags": [
-      "minuman",
-      "jus",
-      "mangga",
-      "juara"
+      "rokok",
+      "tembakau",
+      "juara",
+      "mangga"
     ],
-    "image": "/images/juara-mangga.webp",
+    "image": "/images/rokok-juara-mangga.webp",
     "active": true,
     "activeHours": {
       "enabled": false,
@@ -772,6 +773,490 @@
       "jahe"
     ],
     "image": "/images/komix-rasa-jahe.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-046",
+    "name": "Golda 200ml",
+    "price": 4000,
+    "position": 44,
+    "tags": [
+      "minuman",
+      "kopi",
+      "golda"
+    ],
+    "image": "/images/golda-200ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-047",
+    "name": "Milku Cokelat 200ml",
+    "price": 4000,
+    "position": 45,
+    "tags": [
+      "minuman",
+      "susu",
+      "milku",
+      "cokelat"
+    ],
+    "image": "/images/milku-cokelat-200ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-048",
+    "name": "Milku Strawberry 200ml",
+    "price": 4000,
+    "position": 46,
+    "tags": [
+      "minuman",
+      "susu",
+      "milku",
+      "strawberry"
+    ],
+    "image": "/images/milku-strawberry-200ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-049",
+    "name": "Teh Pucuk 350ml",
+    "price": 4000,
+    "position": 47,
+    "tags": [
+      "minuman",
+      "teh",
+      "teh-pucuk"
+    ],
+    "image": "/images/teh-pucuk-350ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-050",
+    "name": "Madurasa Original 20 gram",
+    "price": 2000,
+    "position": 48,
+    "tags": [
+      "minuman",
+      "madu",
+      "madurasa"
+    ],
+    "image": "/images/madurasa-original-20g.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-051",
+    "name": "Le Minerale 5 Liter",
+    "price": 17000,
+    "position": 49,
+    "tags": [
+      "minuman",
+      "air",
+      "galon",
+      "le-minerale"
+    ],
+    "image": "/images/le-minerale-5-liter.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-052",
+    "name": "Roma Malkist Crackers Coklat 90 g",
+    "price": 7500,
+    "position": 50,
+    "tags": [
+      "makanan",
+      "biskuit",
+      "roma",
+      "malkist",
+      "coklat"
+    ],
+    "image": "/images/roma-malkist-crackers-coklat-90g.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-053",
+    "name": "Roma Malkist Crackers Keju 90 g",
+    "price": 7500,
+    "position": 51,
+    "tags": [
+      "makanan",
+      "biskuit",
+      "roma",
+      "malkist",
+      "keju"
+    ],
+    "image": "/images/roma-malkist-crackers-keju-90g.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-054",
+    "name": "Sari Gandum Selai Coklat",
+    "price": 10000,
+    "position": 52,
+    "tags": [
+      "makanan",
+      "biskuit",
+      "sari-gandum",
+      "coklat"
+    ],
+    "image": "/images/sari-gandum-selai-coklat.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-055",
+    "name": "Sari Gandum Selai Kacang",
+    "price": 10000,
+    "position": 53,
+    "tags": [
+      "makanan",
+      "biskuit",
+      "sari-gandum",
+      "kacang"
+    ],
+    "image": "/images/sari-gandum-selai-kacang.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-056",
+    "name": "Pocari Sweat 500 ml",
+    "price": 8000,
+    "position": 54,
+    "tags": [
+      "minuman",
+      "isotonik",
+      "pocari-sweat"
+    ],
+    "image": "/images/pocari-sweat-500ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-057",
+    "name": "TEBS Sparkling Tea Kaleng 330ml",
+    "price": 6000,
+    "position": 55,
+    "tags": [
+      "minuman",
+      "teh",
+      "sparkling",
+      "tebs"
+    ],
+    "image": "/images/tebs-sparkling-tea-kaleng-330ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-058",
+    "name": "Larutan Cap Kaki Tiga 320ml",
+    "price": 7000,
+    "position": 56,
+    "tags": [
+      "minuman",
+      "larutan",
+      "cap-kaki-tiga"
+    ],
+    "image": "/images/larutan-cap-kaki-tiga-320ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-059",
+    "name": "Bear Brand Nestle 189 ml",
+    "price": 11000,
+    "position": 57,
+    "tags": [
+      "minuman",
+      "susu",
+      "bear-brand",
+      "nestle"
+    ],
+    "image": "/images/bear-brand-nestle-189ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-060",
+    "name": "Bintang Zero (0) Kaleng Biru (330 ml)",
+    "price": 8000,
+    "position": 58,
+    "tags": [
+      "minuman",
+      "non-alkohol",
+      "bintang-zero",
+      "kaleng"
+    ],
+    "image": "/images/bintang-zero-kaleng-biru-330ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-061",
+    "name": "Hydro Coco Minuman Air Kelapa Original 250 ml",
+    "price": 8000,
+    "position": 59,
+    "tags": [
+      "minuman",
+      "air-kelapa",
+      "hydro-coco"
+    ],
+    "image": "/images/hydro-coco-original-250ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-062",
+    "name": "Ultra Sari Kacang Hijau 250 ml",
+    "price": 5000,
+    "position": 60,
+    "tags": [
+      "minuman",
+      "sari-kacang-hijau",
+      "ultra-sari"
+    ],
+    "image": "/images/ultra-sari-kacang-hijau-250ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-063",
+    "name": "Kopi ABC Botol Choco Malt (200 ml)",
+    "price": 5000,
+    "position": 61,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-abc",
+      "botol"
+    ],
+    "image": "/images/kopi-abc-botol-choco-malt-200ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-064",
+    "name": "Minute Maid Pulpy Orange (300 ml)",
+    "price": 7000,
+    "position": 62,
+    "tags": [
+      "minuman",
+      "jus",
+      "jeruk",
+      "minute-maid"
+    ],
+    "image": "/images/minute-maid-pulpy-orange-300ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-065",
+    "name": "Floridina Orange 350 ml",
+    "price": 4000,
+    "position": 63,
+    "tags": [
+      "minuman",
+      "jeruk",
+      "floridina"
+    ],
+    "image": "/images/floridina-orange-350ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-066",
+    "name": "Isoplus",
+    "price": 4000,
+    "position": 64,
+    "tags": [
+      "minuman",
+      "isotonik",
+      "isoplus"
+    ],
+    "image": "/images/isoplus.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-067",
+    "name": "YOU-C 1000 Orange Water 500ml",
+    "price": 9000,
+    "position": 65,
+    "tags": [
+      "minuman",
+      "vitamin-c",
+      "you-c1000",
+      "jeruk"
+    ],
+    "image": "/images/you-c1000-orange-water-500ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-068",
+    "name": "YOU.C1000 UC1000 Botol Kaca",
+    "price": 8000,
+    "position": 66,
+    "tags": [
+      "minuman",
+      "vitamin-c",
+      "you-c1000",
+      "botol-kaca"
+    ],
+    "image": "/images/you-c1000-botol-kaca.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-069",
+    "name": "Yakult",
+    "price": 3000,
+    "position": 67,
+    "tags": [
+      "minuman",
+      "probiotik",
+      "yakult"
+    ],
+    "image": "/images/yakult.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-070",
+    "name": "Teh Rio",
+    "price": 1000,
+    "position": 68,
+    "tags": [
+      "minuman",
+      "teh",
+      "teh-rio"
+    ],
+    "image": "/images/teh-rio.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-071",
+    "name": "Panther",
+    "price": 1000,
+    "position": 69,
+    "tags": [
+      "minuman",
+      "energi",
+      "panther"
+    ],
+    "image": "/images/panther.webp",
     "active": true,
     "activeHours": {
       "enabled": false,
