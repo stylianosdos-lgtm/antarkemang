@@ -725,7 +725,7 @@
   },
   {
     "id": "product-043",
-    "name": "Komik OBH Original",
+    "name": "Komix OBH Original",
     "price": 2500,
     "position": 41,
     "tags": [
@@ -733,7 +733,7 @@
       "obat-batuk",
       "komix"
     ],
-    "image": "/images/komik-obh-original.webp",
+    "image": "/images/komix-obh-original.webp",
     "active": true,
     "activeHours": {
       "enabled": false,
@@ -743,7 +743,7 @@
   },
   {
     "id": "product-044",
-    "name": "Komik Rasa Papermint",
+    "name": "Komix Rasa Papermint",
     "price": 2500,
     "position": 42,
     "tags": [
@@ -752,7 +752,7 @@
       "komix",
       "papermint"
     ],
-    "image": "/images/komik-rasa-papermint.webp",
+    "image": "/images/komix-rasa-papermint.webp",
     "active": true,
     "activeHours": {
       "enabled": false,
@@ -762,7 +762,7 @@
   },
   {
     "id": "product-045",
-    "name": "Komik Rasa Jahe",
+    "name": "Komix Rasa Jahe",
     "price": 2500,
     "position": 43,
     "tags": [
@@ -771,7 +771,7 @@
       "komix",
       "jahe"
     ],
-    "image": "/images/komik-rasa-jahe.webp",
+    "image": "/images/komix-rasa-jahe.webp",
     "active": true,
     "activeHours": {
       "enabled": false,
