@@ -22,9 +22,9 @@ Simpan gambar produk baru ke folder `public/images/` dengan nama file persis sep
 | Luwak White Coffee | `luwak-white-coffee.webp` |
 | Sampoerna A Mild Merah (16 Batang) | `sampoerna-a-mild-merah-16-batang.webp` |
 | Sampoerna A Mild Merah (12 Batang) | `sampoerna-a-mild-merah-12-batang.webp` |
-| Juara Teh Manis | `juara-teh-manis.webp` |
-| Juara Jambu | `juara-jambu.webp` |
-| Juara Mangga | `juara-mangga.webp` |
+| Rokok Juara Teh Manis | `rokok-juara-teh-manis.webp` |
+| Rokok Juara Jambu | `rokok-juara-jambu.webp` |
+| Rokok Juara Mangga | `rokok-juara-mangga.webp` |
 | Aroma Slim (16 batang) | `aroma-slim-16-batang.webp` |
 | Aroma Bold (12 batang) | `aroma-bold-12-batang.webp` |
 | Aroma Bold (16 batang) | `aroma-bold-16-batang.webp` |
@@ -41,9 +41,36 @@ Simpan gambar produk baru ke folder `public/images/` dengan nama file persis sep
 | Oasis (1.500 ml) | `oasis-1500ml.webp` |
 | Tolak Angin Cair | `tolak-angin-cair.webp` |
 | Antangin Cair | `antangin-cair.webp` |
-| Komik OBH Original | `komik-obh-original.webp` |
-| Komik Rasa Papermint | `komik-rasa-papermint.webp` |
-| Komik Rasa Jahe | `komik-rasa-jahe.webp` |
+| Komix OBH Original | `komix-obh-original.webp` |
+| Komix Rasa Papermint | `komix-rasa-papermint.webp` |
+| Komix Rasa Jahe | `komix-rasa-jahe.webp` |
+
+| Golda 200ml | `golda-200ml.webp` |
+| Milku Cokelat 200ml | `milku-cokelat-200ml.webp` |
+| Milku Strawberry 200ml | `milku-strawberry-200ml.webp` |
+| Teh Pucuk 350ml | `teh-pucuk-350ml.webp` |
+| Madurasa Original 20 gram | `madurasa-original-20g.webp` |
+| Le Minerale 5 Liter | `le-minerale-5-liter.webp` |
+| Roma Malkist Crackers Coklat 90 g | `roma-malkist-crackers-coklat-90g.webp` |
+| Roma Malkist Crackers Keju 90 g | `roma-malkist-crackers-keju-90g.webp` |
+| Sari Gandum Selai Coklat | `sari-gandum-selai-coklat.webp` |
+| Sari Gandum Selai Kacang | `sari-gandum-selai-kacang.webp` |
+| Pocari Sweat 500 ml | `pocari-sweat-500ml.webp` |
+| TEBS Sparkling Tea Kaleng 330ml | `tebs-sparkling-tea-kaleng-330ml.webp` |
+| Larutan Cap Kaki Tiga 320ml | `larutan-cap-kaki-tiga-320ml.webp` |
+| Bear Brand Nestle 189 ml | `bear-brand-nestle-189ml.webp` |
+| Bintang Zero (0) Kaleng Biru (330 ml) | `bintang-zero-kaleng-biru-330ml.webp` |
+| Hydro Coco Minuman Air Kelapa Original 250 ml | `hydro-coco-original-250ml.webp` |
+| Ultra Sari Kacang Hijau 250 ml | `ultra-sari-kacang-hijau-250ml.webp` |
+| Kopi ABC Botol Choco Malt (200 ml) | `kopi-abc-botol-choco-malt-200ml.webp` |
+| Minute Maid Pulpy Orange (300 ml) | `minute-maid-pulpy-orange-300ml.webp` |
+| Floridina Orange 350 ml | `floridina-orange-350ml.webp` |
+| Isoplus | `isoplus.webp` |
+| YOU-C 1000 Orange Water 500ml | `you-c1000-orange-water-500ml.webp` |
+| YOU.C1000 UC1000 Botol Kaca | `you-c1000-botol-kaca.webp` |
+| Yakult | `yakult.webp` |
+| Teh Rio | `teh-rio.webp` |
+| Panther | `panther.webp` |
 
 Contoh path gambar lengkap: `/images/good-day-cappuccino-with-cocoa-granule.webp`.
 
