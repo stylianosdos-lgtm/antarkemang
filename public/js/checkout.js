@@ -51,7 +51,7 @@ export function validateCheckoutInput({ customerName, customerPhone, address, la
   };
 }
 
-export function buildWhatsAppMessage({ customer, summary, note }) {
+export function buildWhatsAppMessage({ customer, summary, note, delivery = { fee: 7000, eta: "30–60 menit" } }) {
   const lines = [
     "PESANAN BARU",
     "",
@@ -71,7 +71,10 @@ export function buildWhatsAppMessage({ customer, summary, note }) {
   });
 
   lines.push("");
-  lines.push(`Total: ${formatRupiah(summary.totalAmount)}`);
+  lines.push(`Subtotal produk: ${formatRupiah(summary.totalAmount)}`);
+  lines.push(`Ongkos kirim: ${formatRupiah(delivery.fee)}`);
+  lines.push(`Estimasi pengantaran: ${delivery.eta} sejak pesanan dikonfirmasi`);
+  lines.push(`Total pembayaran: ${formatRupiah(summary.totalAmount + delivery.fee)}`);
   lines.push("");
   lines.push(`Catatan: ${String(note || "").trim() || "-"}`);
 

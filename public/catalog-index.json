@@ -4,49 +4,779 @@
     "name": "Air Mineral 600ml",
     "price": 5000,
     "position": 1,
-    "tags": ["minuman", "air", "botol"],
+    "tags": [
+      "minuman",
+      "air",
+      "botol"
+    ],
     "image": "/images/air-mineral.webp",
-    "active": true,
-    "activeHours": { "enabled": false, "start": "00:00", "end": "23:59" }
+    "active": true
   },
   {
     "id": "product-002",
     "name": "Telur Ayam Negeri 1 kg",
     "price": 28000,
     "position": 2,
-    "tags": ["sembako", "protein", "telur"],
+    "tags": [
+      "sembako",
+      "protein",
+      "telur"
+    ],
     "image": "/images/telur-ayam.webp",
-    "active": true,
-    "activeHours": { "enabled": false, "start": "00:00", "end": "23:59" }
-  },
-  {
-    "id": "product-003",
-    "name": "Martabak Manis Keju",
-    "price": 32000,
-    "position": 3,
-    "tags": ["makanan", "martabak", "sore-malam"],
-    "image": "/images/martabak.webp",
-    "active": true,
-    "activeHours": { "enabled": true, "start": "16:00", "end": "23:00" }
-  },
-  {
-    "id": "product-004",
-    "name": "Nasi Goreng Kampung",
-    "price": 18000,
-    "position": 4,
-    "tags": ["makanan", "nasi", "malam-pagi"],
-    "image": "/images/nasi-goreng.webp",
-    "active": true,
-    "activeHours": { "enabled": true, "start": "20:00", "end": "02:00" }
+    "active": true
   },
   {
     "id": "product-005",
     "name": "Minyak Goreng Pouch 1L",
     "price": 19500,
-    "position": 5,
-    "tags": ["sembako", "minyak", "dapur"],
+    "position": 3,
+    "tags": [
+      "sembako",
+      "minyak",
+      "dapur"
+    ],
     "image": "/images/minyak-goreng.webp",
-    "active": false,
-    "activeHours": { "enabled": false, "start": "00:00", "end": "23:59" }
+    "active": false
+  },
+  {
+    "id": "product-006",
+    "name": "Good Day Cappuccino with Cocoa Granule",
+    "price": 3000,
+    "position": 4,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/good-day-cappuccino-with-cocoa-granule.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-007",
+    "name": "Caffino Kopi Latte Choco Hazelnut",
+    "price": 2500,
+    "position": 5,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/caffino-kopi-latte-choco-hazelnut.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-008",
+    "name": "Top Kopi Cappuccino",
+    "price": 2000,
+    "position": 6,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/top-kopi-cappuccino.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-009",
+    "name": "Top Kopi Tubruk Gula Aren",
+    "price": 2000,
+    "position": 7,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/top-kopi-tubruk-gula-aren.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-010",
+    "name": "Top Kopi Mokachinno Double Shot",
+    "price": 2000,
+    "position": 8,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/top-kopi-mokachinno-double-shot.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-011",
+    "name": "Indomie Goreng",
+    "price": 5000,
+    "position": 9,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "indomie"
+    ],
+    "image": "/images/indomie-goreng.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-012",
+    "name": "Indomie Soto",
+    "price": 5000,
+    "position": 10,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "indomie"
+    ],
+    "image": "/images/indomie-soto.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-013",
+    "name": "Indomie Kari",
+    "price": 5000,
+    "position": 11,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "indomie"
+    ],
+    "image": "/images/indomie-kari.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-014",
+    "name": "Sarimi isi 2 Ayam Bawang",
+    "price": 5000,
+    "position": 12,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "sarimi"
+    ],
+    "image": "/images/sarimi-isi-2-ayam-bawang.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-015",
+    "name": "Sarimi isi 2 Soto",
+    "price": 5000,
+    "position": 13,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "sarimi"
+    ],
+    "image": "/images/sarimi-isi-2-soto.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-016",
+    "name": "Mie Sedaap Goreng Original",
+    "price": 5000,
+    "position": 14,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "sedaap"
+    ],
+    "image": "/images/mie-sedaap-goreng-original.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-017",
+    "name": "Mie Sedaap Soto",
+    "price": 5000,
+    "position": 15,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "sedaap"
+    ],
+    "image": "/images/mie-sedaap-soto.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-018",
+    "name": "Mie Sedaap Kari Special",
+    "price": 5000,
+    "position": 16,
+    "tags": [
+      "makanan",
+      "mie-instan",
+      "mie",
+      "sedaap"
+    ],
+    "image": "/images/mie-sedaap-kari-special.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-019",
+    "name": "Kopi Kapal Api TANPA Gula",
+    "price": 1500,
+    "position": 17,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/kopi-kapal-api-tanpa-gula.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-020",
+    "name": "Kopi Kapal Api ADA Gula",
+    "price": 2000,
+    "position": 18,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/kopi-kapal-api-ada-gula.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-021",
+    "name": "Luwak White Coffee",
+    "price": 2500,
+    "position": 19,
+    "tags": [
+      "minuman",
+      "kopi",
+      "kopi-instan"
+    ],
+    "image": "/images/luwak-white-coffee.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-022",
+    "name": "Sampoerna A Mild Merah (16 Batang)",
+    "price": 40000,
+    "position": 20,
+    "tags": [
+      "rokok",
+      "tembakau",
+      "sampoerna"
+    ],
+    "image": "/images/sampoerna-a-mild-merah-16-batang.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-023",
+    "name": "Sampoerna A Mild Merah (12 Batang)",
+    "price": 30000,
+    "position": 21,
+    "tags": [
+      "rokok",
+      "tembakau",
+      "sampoerna"
+    ],
+    "image": "/images/sampoerna-a-mild-merah-12-batang.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-024",
+    "name": "Juara Teh Manis",
+    "price": 17000,
+    "position": 22,
+    "tags": [
+      "minuman",
+      "teh",
+      "juara"
+    ],
+    "image": "/images/juara-teh-manis.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-025",
+    "name": "Juara Jambu",
+    "price": 17000,
+    "position": 23,
+    "tags": [
+      "minuman",
+      "jus",
+      "jambu",
+      "juara"
+    ],
+    "image": "/images/juara-jambu.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-026",
+    "name": "Juara Mangga",
+    "price": 17000,
+    "position": 24,
+    "tags": [
+      "minuman",
+      "jus",
+      "mangga",
+      "juara"
+    ],
+    "image": "/images/juara-mangga.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-027",
+    "name": "Aroma Slim (16 batang)",
+    "price": 19000,
+    "position": 25,
+    "tags": [
+      "rokok",
+      "tembakau",
+      "aroma"
+    ],
+    "image": "/images/aroma-slim-16-batang.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-028",
+    "name": "Aroma Bold (12 batang)",
+    "price": 20000,
+    "position": 26,
+    "tags": [
+      "rokok",
+      "tembakau",
+      "aroma"
+    ],
+    "image": "/images/aroma-bold-12-batang.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-029",
+    "name": "Aroma Bold (16 batang)",
+    "price": 25000,
+    "position": 27,
+    "tags": [
+      "rokok",
+      "tembakau",
+      "aroma"
+    ],
+    "image": "/images/aroma-bold-16-batang.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-030",
+    "name": "Marlboro Kretek Merah",
+    "price": 17000,
+    "position": 28,
+    "tags": [
+      "rokok",
+      "tembakau",
+      "marlboro",
+      "kretek"
+    ],
+    "image": "/images/marlboro-kretek-merah.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-031",
+    "name": "Marlboro Merah",
+    "price": 55000,
+    "position": 29,
+    "tags": [
+      "rokok",
+      "tembakau",
+      "marlboro"
+    ],
+    "image": "/images/marlboro-merah.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-032",
+    "name": "Ultra Milk Full Cream (250 ml)",
+    "price": 9000,
+    "position": 30,
+    "tags": [
+      "minuman",
+      "susu",
+      "ultra-milk"
+    ],
+    "image": "/images/ultra-milk-full-cream-250ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-033",
+    "name": "Ultra Milk Coklat (250 ml)",
+    "price": 9000,
+    "position": 31,
+    "tags": [
+      "minuman",
+      "susu",
+      "ultra-milk",
+      "coklat"
+    ],
+    "image": "/images/ultra-milk-coklat-250ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-034",
+    "name": "Ultra Milk Stroberi (250 ml)",
+    "price": 9000,
+    "position": 32,
+    "tags": [
+      "minuman",
+      "susu",
+      "ultra-milk",
+      "stroberi"
+    ],
+    "image": "/images/ultra-milk-stroberi-250ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-035",
+    "name": "Aqua (600 ml)",
+    "price": 5000,
+    "position": 33,
+    "tags": [
+      "minuman",
+      "air",
+      "botol",
+      "aqua"
+    ],
+    "image": "/images/aqua-600ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-036",
+    "name": "Aqua (1.500 ml)",
+    "price": 8000,
+    "position": 34,
+    "tags": [
+      "minuman",
+      "air",
+      "botol",
+      "aqua"
+    ],
+    "image": "/images/aqua-1500ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-037",
+    "name": "Le Minerale (600 ml)",
+    "price": 5000,
+    "position": 35,
+    "tags": [
+      "minuman",
+      "air",
+      "botol",
+      "le-minerale"
+    ],
+    "image": "/images/le-minerale-600ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-038",
+    "name": "Le Minerale (1.500 ml)",
+    "price": 8000,
+    "position": 36,
+    "tags": [
+      "minuman",
+      "air",
+      "botol",
+      "le-minerale"
+    ],
+    "image": "/images/le-minerale-1500ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-039",
+    "name": "Le Minerale (15 Liter)",
+    "price": 24000,
+    "position": 37,
+    "tags": [
+      "minuman",
+      "air",
+      "galon",
+      "le-minerale"
+    ],
+    "image": "/images/le-minerale-15-liter.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-040",
+    "name": "Oasis (1.500 ml)",
+    "price": 5500,
+    "position": 38,
+    "tags": [
+      "minuman",
+      "air",
+      "botol",
+      "oasis"
+    ],
+    "image": "/images/oasis-1500ml.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-041",
+    "name": "Tolak Angin Cair",
+    "price": 5000,
+    "position": 39,
+    "tags": [
+      "kesehatan",
+      "obat-herbal",
+      "tolak-angin"
+    ],
+    "image": "/images/tolak-angin-cair.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-042",
+    "name": "Antangin Cair",
+    "price": 5000,
+    "position": 40,
+    "tags": [
+      "kesehatan",
+      "obat-herbal",
+      "antangin"
+    ],
+    "image": "/images/antangin-cair.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-043",
+    "name": "Komik OBH Original",
+    "price": 2500,
+    "position": 41,
+    "tags": [
+      "kesehatan",
+      "obat-batuk",
+      "komix"
+    ],
+    "image": "/images/komik-obh-original.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-044",
+    "name": "Komik Rasa Papermint",
+    "price": 2500,
+    "position": 42,
+    "tags": [
+      "kesehatan",
+      "obat-batuk",
+      "komix",
+      "papermint"
+    ],
+    "image": "/images/komik-rasa-papermint.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
+  },
+  {
+    "id": "product-045",
+    "name": "Komik Rasa Jahe",
+    "price": 2500,
+    "position": 43,
+    "tags": [
+      "kesehatan",
+      "obat-batuk",
+      "komix",
+      "jahe"
+    ],
+    "image": "/images/komik-rasa-jahe.webp",
+    "active": true,
+    "activeHours": {
+      "enabled": false,
+      "start": "00:00",
+      "end": "23:59"
+    }
   }
 ]
